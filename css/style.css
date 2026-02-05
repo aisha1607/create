@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* .container {
+  max-width: 1170px;
+  width: 100%;
+  margin: 0 auto;
+} */
+body {
+  background-color: rgba(0, 0, 0, 0.853);
+}
+
+.NFT {
+  display: flex;
+  margin-left: 100px;
+  margin-top: 35px;
+}
+.NFT a {
+  color: white;
+  margin-left: 50px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+.NFT a:hover {
+  color: saddlebrown;
+}
+.NFT h2 {
+  color: white;
+  margin-right: 500px;
+  margin-top: 17px;
+}
+.NFT button {
+  width: 130px;
+  height: 40px;
+  margin-left: 25px;
+  background-color: blueviolet;
+  border-radius: 10px;
+  border: none;
+  margin-top: 8px;
+}
+.NFT1 h5 {
+  color: white;
+  margin-left: 1280px;
+  position: relative;
+  /* left: 1080px; */
+  bottom: 25px;
+}
+.NFT1 img {
+  margin-left: 1250px;
+  position: relative;
+  /* left: 1050px; */
+  bottom: 45px;
+}
+.create {
+  display: flex;
+  gap: 210px;
+}
+.create1 img {
+  width: 610px;
+  height: 670px;
+}
+.create2 h1 {
+  color: white;
+  font-size: 55px;
+  margin-top: 80px;
+}
+.create2 p {
+  font-size: 30px;
+  color: rgba(255, 255, 255, 0.853);
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+.create2 input {
+  border-radius: 20px;
+  width: 330px;
+  height: 46px;
+  border: none;
+}
+.create2 img {
+  position: relative;
+  bottom: 33px;
+  margin-left: 20px;
+}
+.create2 h5 {
+  margin-left: 50px;
+  position: relative;
+  bottom: 53px;
+  color: rgba(152, 148, 148, 0.444);
+}
+.create3 input {
+  border-radius: 20px;
+  width: 330px;
+  height: 46px;
+  background-color: blueviolet;
+  border: none;
+}
+.create3 h4 {
+  color: white;
+  margin-left: 110px;
+  position: relative;
+  bottom: 35px;
+}
+.marketplace {
+  width: 1515px;
+  height: 380px;
+  background-color: rgba(169, 169, 169, 0.282);
+  margin-top: 50px;
+  display: flex;
+  gap: 120px;
+}
+.marketplace2 {
+  display: flex;
+  gap: 20px;
+  margin-left: 200px;
+  margin-top: 30px;
+}
+.marketplace2 img {
+  width: 32px;
+  height: 32px;
+}
+.marketplace2 h4 {
+  color: white;
+  margin-top: 7px;
+}
+.marketplace1 p {
+  color: rgba(255, 255, 255, 0.262);
+  margin-left: 200px;
+  margin-top: 20px;
+  font-size: 18px;
+}
+.joinour {
+  display: flex;
+  gap: 10px;
+  margin-left: 200px;
+  margin-top: 15px;
+}
+.explore h1 {
+  color: white;
+  margin-top: 30px;
+}
+.explore h4 {
+  color: rgba(255, 255, 255, 0.262);
+  margin-top: 15px;
+}
+.joinour1 h1 {
+  color: white;
+  margin-top: 30px;
+}
+.joinour1 p {
+  color: rgba(255, 255, 255, 0.262);
+  margin-top: 20px;
+  font-size: 20px;
+}
+.joinour1 button {
+  width: 400px;
+  height: 60px;
+  margin-top: 25px;
+  border-radius: 20px;
+  border: none;
+}
+.joinour1 h5 {
+  color: black;
+  position: relative;
+  bottom: 40px;
+  left: 15px;
+}
+.joinour2 button {
+  width: 170px;
+  height: 60px;
+  background-color: blueviolet;
+  border-radius: 20px;
+  border: none;
+  position: relative;
+  left: 230px;
+  bottom: 105px;
+}
+hr {
+  width: 1120px;
+  margin-left: 190px;
+  position: relative;
+  bottom: 120px;
+}
+.market1 h5 {
+  color: rgba(255, 255, 255, 0.262);
+  margin-left: 200px;
+  position: relative;
+  bottom: 60px;
+}
